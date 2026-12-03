@@ -200,28 +200,8 @@ a {
 .header__inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  height: 68px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 800;
-  font-size: 1.1rem;
-}
-
-.logo__marca {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  background: var(--tinta);
-  color: var(--acento-claro);
-  font-size: 0.8rem;
+  justify-content: center;
+  height: 60px;
 }
 
 .nav {
@@ -654,7 +634,9 @@ a {
 
 @media (max-width: 720px) {
   .nav {
-    display: none;
+    gap: 18px;
+    font-size: 0.9rem;
+    white-space: nowrap;
   }
 
   .hero {
